@@ -15,7 +15,7 @@
 
 | | | |
 |---|---|---|
-| 🛡️ **[PANOPTIS](https://github.com/Shinraya-Tech-Labs/AgentWatch)** <br/><sub>formerly AgentWatch</sub> | Sits between an agent and its tools and decides on every call *before* it runs: the `rm -rf` gets blocked, the `git push --force` waits for a human, and instructions hidden in a web page get stripped before the agent reads them. | ⭐ 77 · 🍴 33 · 👥 60+ contributors |
+| 🛡️ **[PANOPTIS](https://github.com/Shinraya-Tech-Labs/AgentWatch)** <br/><sub>formerly AgentWatch</sub> | Sits between an agent and its tools and decides on every call *before* it runs: the `rm -rf` gets blocked, the `git push --force` waits for a human, and instructions hidden in a web page get stripped before the agent reads them. | ⭐ 33 · 🍴 77 · 👥 60+ contributors |
 | 👁️ **[SentinelCV](https://github.com/Shinraya-Tech-Labs/SentinelCV)** | Turns existing CCTV, IP cameras and RTSP streams into real-time AI safety monitors. YOLOv8 + OpenCV, instant Telegram alerts. Fall detection live; PPE, intrusion and fire/smoke next. | Computer vision |
 | 🌉 **[Credsbanking](https://github.com/sreerevanth/Credsbanking)** | Loan readiness for India's small businesses: reads a bank statement, checks government schemes against their official rules and drafts a loan file. 15 assistants, one per Indian language. | SWoC Season 7 |
 
